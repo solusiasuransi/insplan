@@ -1,0 +1,9 @@
+{
+  "name": "solusi-asuransi-report-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generator laporan analisis CFP Solusi Asuransi — deploy di Netlify Functions.",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
